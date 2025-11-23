@@ -85,7 +85,7 @@ const Contact = () => {
               <h2>E-mail</h2>
               <div className="w-full h-px my-2 bg-white/30" />
               <p className="hover-animated relative inline-block cursor-pointer text-xl tracking-wider lowercase md:text-2xl lg:text-3xl">
-                dhamankartejas14@gmail.com
+                tejasdhame05@gmail.com
                 <span className="underline absolute left-0 bottom-0 w-full h-[2px] bg-gold origin-left scale-x-0"></span>
               </p>
             </div>

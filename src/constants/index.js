@@ -1,182 +1,145 @@
-
 // ⭐ TEJAS — SERVICES YOU OFFER
 export const servicesData = [
   {
-    title: "Full-Stack Development",
+    title: "Full-Stack .NET Development",
     description:
-      "I build fast, scalable, and modern full-stack applications using MERN, Next.js, Bun.js, and secure backend architectures.",
+      "I build scalable and maintainable web applications using ASP.NET Core, MVC architecture, Entity Framework, and clean backend architecture.",
     items: [
       {
-        title: "Frontend Development",
-        description: "(React, Next.js, Tailwind, shadcn UI, TypeScript)",
+        title: "Backend Development",
+        description:
+          "(ASP.NET Core, Web API, MVC, Entity Framework, C#, REST APIs)",
       },
       {
-        title: "Backend Engineering",
-        description: "(Node.js, Express, Bun.js, REST APIs, Authentication)",
+        title: "Frontend Development",
+        description:
+          "(React.js, HTML, CSS, JavaScript, Responsive UI/UX)",
       },
       {
         title: "Database Systems",
-        description: "(MongoDB, Query Optimization, Schema Design)",
+        description:
+          "(SQL Server, LINQ, Stored Procedures, Schema Design)",
       },
     ],
   },
+
   {
-    title: "DevOps & Deployment",
+    title: "Software Development & Engineering",
     description:
-      "I deploy high-performance applications with CI/CD, containerization, and cloud hosting.",
+      "I develop reliable, optimized, and well-structured software solutions using modern engineering practices.",
     items: [
       {
-        title: "CI/CD Pipelines",
-        description: "(GitHub Actions, Docker, Vercel, Netlify)",
+        title: "Programming",
+        description: "(C, C++, Java, C#, OOP, DSA)",
       },
       {
-        title: "Server & Infra",
-        description: "(Linux, Nginx, Performance Optimization)",
+        title: "Version Control",
+        description: "(Git, GitHub, Branching Workflows)",
       },
       {
-        title: "Monitoring",
-        description: "(Logs, Analytics, Lighthouse 90+ Performance Tuning)",
+        title: "Performance Optimization",
+        description:
+          "(Algorithm Efficiency, Debugging, Code Refactoring)",
       },
     ],
   },
+
   {
-    title: "AI & Automation",
+    title: "AI & Integrations",
     description:
-      "I integrate AI models like Gemini, ElevenLabs, and voice agents into production-ready systems.",
+      "I integrate third-party APIs, AI tools, and automation workflows into full-stack solutions.",
     items: [
       {
-        title: "AI Voice Integrations",
-        description: "(ElevenLabs, Twilio AI, Voice Agents)",
+        title: "API Integrations",
+        description: "(Giphy API, REST APIs, JSON, Fetch)",
       },
       {
-        title: "AI-powered Apps",
-        description: "(Gemini API, AI assistants, Pose Detection)",
+        title: "AI Features",
+        description: "(AI Assistants, Data Processing Pipelines)",
       },
       {
         title: "Automation",
-        description: "(Workflows, Schedulers, Lead Automation)",
+        description: "(Workflows, Scheduling, Form Automation)",
       },
     ],
   },
+
   {
-    title: "Web & Mobile Apps",
+    title: "Web Applications",
     description:
-      "I build responsive, pixel-perfect web apps and mobile-friendly interfaces.",
+      "Creating responsive, user-friendly applications that solve real business needs.",
     items: [
       {
-        title: "Cross-Platform Apps",
-        description: "(React Native, PWAs, Offline Mode)",
+        title: "Role-Based Applications",
+        description: "(Authentication, Authorization, Admin Panels)",
       },
       {
-        title: "E-Commerce Apps",
-        description: "(Stripe, Payments, Inventory, Admin Dashboards)",
+        title: "CRUD Systems",
+        description: "(Enterprise-level management dashboards)",
       },
       {
         title: "Business Websites",
-        description: "(Landing Pages, SEO, High-Conversion UI/UX)",
+        description: "(Landing Pages, SEO, Modern UI/UX)",
       },
     ],
   },
 ];
+
 
 
 // ⭐ TEJAS — FEATURED PROJECTS
 export const projects = [
   {
     id: 1,
-    name: "Gym Management System (AI Fitness Tracker)",
+    name: "Employee Portal – ASP.NET Core",
     description:
-      "AI-powered fitness tracking app using MediaPipe + Gemini API with real-time pose detection.",
-    href: "hhttps://github.com/TejasDhamankar/Interview_prep_ai",
-    image: "/assets/projects/gym.png",
-    frameworks: ["Next.js", "Node.js", "Express", "MongoDB", "MediaPipe"],
+      "A full-stack employee management system featuring authentication, authorization, profile handling, and complete CRUD operations.",
+    href: "#", // Add GitHub link here
+    image: "/assets/projects/employee-portal.png",
+    frameworks: ["ASP.NET Core", "C#", "SQL Server", "MVC", "Entity Framework"],
   },
   {
     id: 2,
-    name: "The Pune Caterers (Live Project)",
+    name: "Study Notion – MERN Stack",
     description:
-      "High-performance production website built using Bun.js backend and Next.js frontend.",
-    href: "https://www.thepunecaterers.com/",   
-    image: "/assets/projects/punecaters.png",
-    frameworks: ["Next.js", "Bun.js", "Tailwind"],
+      "A full e-learning platform with authentication, role-based dashboards, and course management.",
+    href: "https://github.com/TejasDhamankar/Study-Notion",
+    image: "/assets/projects/study-notion.png",
+    frameworks: ["React", "Node.js", "Express", "MongoDB"],
   },
   {
     id: 3,
-    name: "JusticeSupportNow (Live Project)",
+    name: "React GIF Generator",
     description:
-      "Lead-generation legal platform with case evaluation logic and Google Ads tracking.",
-    href: "https://justicesupportnow.com/",
-    image: "/assets/projects/justice.png",
-    frameworks: ["Next.js", "Tailwind"],
-  },
-  {
-    id: 4,
-    name: "Voice2 Smoky — Voice AI App",
-    description:
-      "Voice-enabled AI interaction app using ElevenLabs, Twilio AI, and Bun.js.",
-    href: "https://voice2-smoky.vercel.app/",
-    image: "/assets/projects/voice2.png",
-    frameworks: ["Next.js", "Bun.js", "Vercel"],
-  },
-  {
-    id: 5,
-    name: "Xseize – AI Voice Agent Platform",
-    description:
-      "Enterprise-grade AI voice agent dashboard with analytics and CRM integration.",
-    href: "https://www.xseize.com/",
-    image: "/assets/projects/xseize.png",
-    frameworks: ["Next.js"],
-  },
-  {
-    id: 6,
-    name: "Cohousy – Real Estate Platform (Live)",
-    description:
-      "A property management and real-estate automation platform with secure email workflows and lead management.",
-    href: "https://cohousy.com/",
-    image: "/assets/projects/cohousy.png",
-    frameworks: ["Next.js", "Node.js", "Nodemailer", "Tailwind"],
-  },
-  {
-    id: 7,
-    name: "Study Notion – E-learning Platform",
-    description:
-      "Full MERN education platform with dashboards, authentication, and course management.",
-    href: "https://github.com/TejasDhamankar/Study-Notion",
-    image: "/assets/projects/StudyNotion.png",
-    frameworks: ["React", "Node.js", "Express", "MongoDB"],
+      "A Giphy-powered GIF search engine built using React, allowing users to fetch trending and custom GIFs through the Giphy API.",
+    href: "#", // Add GitHub link here
+    image: "/assets/projects/gif-generator.png",
+    frameworks: ["React.js", "JavaScript", "Giphy API"],
   },
 ];
 
-//experience 
+
 
 // ⭐ TEJAS — EXPERIENCE
 export const experience = [
   {
     id: 1,
-    role: "Full-Stack Developer Intern",
-    company: "Backtick Labs",
-    period: "Oct 2025 – Present",
-    stipend:"15k",
-    description:
-      "Building production-grade applications using Next.js, Bun.js, MongoDB, and shadcn UI with performance-focused architecture.",
-    tech: ["Next.js", "Bun.js", "MongoDB", "Tailwind", "shadcn UI", "JWT", "CI/CD"],
-  },
-  {
-    id: 2,
     role: "C++ Programming Intern",
-    company: "Codesoft",
+    company: "Codesoft, Pune",
     period: "Dec 2023 – Jan 2024",
-    stipend:"none",
+    stipend: "None",
     description:
-      "Developed efficient C++ solutions and improved system-level understanding of algorithms and performance.",
+      "Developed optimized C++ programs, explored algorithms, and collaborated with team members to debug and improve code efficiency.",
     tech: ["C++", "OOP", "DSA", "Problem Solving"],
   },
 ];
 
+
+
 // ⭐ TEJAS — SOCIAL LINKS
 export const socials = [
-  { name: "GitHub", href: "https://github.com/TejasDhamankar" },
-  { name: "LinkedIn", href: "https://www.linkedin.com/in/tejas-dhamankar-1256322a5" },
-  { name: "Email", href: "mailto:dhamankartejas14@gmail.com" },
-  { name: "Phone", href: "tel:+918262869754" },
+  { name: "GitHub", href: "https://github.com/TejasDhame" },
+  { name: "LinkedIn", href: "https://www.linkedin.com/in/tejas-dhame" },
+  { name: "Email", href: "tejasdhame05@gmail.com" },
+  { name: "Phone", href: "tel:+919307109030" },
 ];
