@@ -69,7 +69,7 @@ const About = () => {
       <div className="flex flex-col items-start justify-center gap-12 px-10 pb-24 lg:flex-row lg:gap-20">
         <img
           ref={imgRef}
-          src="images/man1.png"
+          src="images/TejasDhame.jpg"
           alt="man"
           className="w-full lg:w-1/3 rounded-3xl"
         />

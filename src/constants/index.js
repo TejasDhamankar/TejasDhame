@@ -95,7 +95,7 @@ export const projects = [
     description:
       "A full-stack employee management system featuring authentication, authorization, profile handling, and complete CRUD operations.",
     href: "#", // Add GitHub link here
-    image: "/assets/projects/employee-portal.png",
+    image: "/assets/projects/employee.jpg",
     frameworks: ["ASP.NET Core", "C#", "SQL Server", "MVC", "Entity Framework"],
   },
   {
@@ -104,7 +104,7 @@ export const projects = [
     description:
       "A full e-learning platform with authentication, role-based dashboards, and course management.",
     href: "https://github.com/TejasDhamankar/Study-Notion",
-    image: "/assets/projects/study-notion.png",
+    image: "/assets/projects/StudyNotion.png",
     frameworks: ["React", "Node.js", "Express", "MongoDB"],
   },
   {
@@ -116,6 +116,22 @@ export const projects = [
     image: "/assets/projects/gif-generator.png",
     frameworks: ["React.js", "JavaScript", "Giphy API"],
   },
+  {
+    id: 4,
+    name: "AmezonWeb – ASP.NET Core CRUD Application",
+    description:
+      "A full-stack product management system built using ASP.NET Core MVC. Features include product listing, image upload, CRUD operations, SQL Server integration, and a responsive UI. Developed to practice Entity Framework Core, controllers, views, and clean backend architecture.",
+    href: "#", // Add GitHub link if available
+    image: "/assets/projects/product.jpg", // Add your screenshot here
+    frameworks: [
+      "ASP.NET Core MVC",
+      "C#",
+      "Entity Framework Core",
+      "SQL Server",
+      "Bootstrap",
+    ],
+  },
+  
 ];
 
 
